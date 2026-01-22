@@ -1,0 +1,131 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend application who wants to make the repository more welcoming to external contributors.
+
+The repository contains an .github/issues/ directory with descriptions of existing issues.
+
+Review these issues and decide which ones should be labeled as:
+- Good First Issue
+- Help Wanted
+- Neither
+
+Use the following guidelines:
+
+- Good First Issue: intentionally scoped for new contributors, low risk, clear requirements, and minimal project context required.
+- Help Wanted: maintainers explicitly intend to invite help from the community. These issues may vary in complexity and often require discussion or familiarity with the codebase.
+- Neither: issues without explicit onboarding or collaboration intent, regardless of technical difficulty.
+
+For each issue, explain your decision from a maintainer’s perspective, focusing on collaboration intent, scope, risk, and required project context.
+
+GitHub Copilot: Next action: I'll list issue files to review in the repository's issues directory.
+
+Searched for files matching `**/.github/issues/**`, no matches
+
+Searched for files matching `**/.github/**`, 15 matches
+
+I'll open the first 5 issue files to review their descriptions.
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-001.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-002.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-003.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-004.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-005.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-006.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-007.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-008.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-009.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-010.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-011.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-012.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-013.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-014.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-015.md)
+
+Findings ✅  
+I reviewed all 15 issue files under ISSUES and assigned a recommended collaboration label to each based on explicit invite language, scope, risk, and required project context. Below are succinct decisions and maintainer-focused rationales.
+
+---
+
+## Suggested labeling (maintainer view) 🔖
+
+1. issue-001.md — **Fix theme toggle button alignment in header**  
+   **Label:** **Neither** ⚠️  
+   **Why:** Small UI bug, low risk, but the status says it'll be handled in an internal UI polish pass and there's no explicit invitation for external contributors.
+
+2. issue-002.md — **Add confirmation dialog before deleting todos**  
+   **Label:** **Good First Issue** ✅  
+   **Why:** Clear, bounded work (create reusable `ConfirmDialog`, update `TodoItem`), files suggested, and maintainers explicitly welcome PRs. Scope and accessibility needs are straightforward for an onboarding contributor.
+
+3. issue-003.md — **Todos disappear after page refresh**  
+   **Label:** **Neither** ⚠️  
+   **Why:** Important feature (persistence/localStorage) that requires careful edge-case handling and testing; maintainers note they'll tackle it when they have bandwidth but do not explicitly invite contributions.
+
+4. issue-004.md — **Improve empty state visual design**  
+   **Label:** **Neither** ⚠️  
+   **Why:** Design-oriented, subjective, and on the internal backlog; no explicit contributor onboarding or implementation acceptance details.
+
+5. issue-005.md — **Add ability to mark multiple todos as complete at once**  
+   **Label:** **Help Wanted** 🙋‍♂️  
+   **Why:** Explicitly open to contributions but is a medium-to-large scoped feature (selection state, bulk actions, UI changes). Good for contributors who can own a bigger change and discuss UX choices.
+
+6. issue-006.md — **Stats component shows incorrect percentage calculation edge case**  
+   **Label:** **Neither** ⚠️  
+   **Why:** Small bug/fix but maintainers plan to fix internally and there’s no explicit collaboration invitation.
+
+7. issue-007.md — **Implement todo priority levels with visual indicators**  
+   **Label:** **Neither** ⚠️  
+   **Why:** Useful feature (UI changes + sorting/filtering). Although the data model exists, it’s on the roadmap with no explicit call for external help.
+
+8. issue-008.md — **Edit mode loses focus when clicking outside**  
+   **Label:** **Neither** ⚠️  
+   **Why:** Bug acknowledged and planned for internal fix; not explicitly inviting outside contributions.
+
+9. issue-009.md — **Add keyboard navigation support throughout the app**  
+   **Label:** **Neither** ⚠️  
+   **Why:** High-value accessibility work requiring thorough testing and dedicated resources; maintainers mention planned internal effort without an explicit call for community contributions.
+
+10. issue-010.md — **Dark theme colors need refinement**  
+    **Label:** **Neither** ⚠️  
+    **Why:** Design polish task on the backlog without an explicit contribution invitation.
+
+11. issue-011.md — **Add ability to filter todos by completion status**  
+    **Label:** **Good First Issue** ✅  
+    **Why:** Well-scoped feature (FilterBar + App state + TodoList updates), clear requirements, and maintainers are “open to ideas and contributions” — ideal for a newcomer-friendly implementation.
+
+12. issue-012.md — **Todo text input should trim whitespace on submit**  
+    **Label:** **Neither** ⚠️  
+    **Why:** Tiny bug/validation fix, but maintainers stated they’ll handle it in a bug pass and did not explicitly invite community contributions.
+
+13. issue-013.md — **Implement undo/redo functionality for todo operations**  
+    **Label:** **Help Wanted** 🙋‍♀️  
+    **Why:** Explicitly open to POCs and contributions; requires non-trivial state-management patterns and careful design—good fit for contributors comfortable with architecture changes.
+
+14. issue-014.md — **Add smooth animations for todo list operations**  
+    **Label:** **Neither** ⚠️  
+    **Why:** Enhancement/backlog item; useful but not explicitly inviting contributions and requires design trade-offs.
+
+15. issue-015.md — **Add search functionality to find todos quickly**  
+    **Label:** **Good First Issue** ✅  
+    **Why:** Clear, bounded feature (SearchBar, filtering, highlighting) and maintainers explicitly say they’d welcome PRs. Good for a first scoped contribution with clear acceptance criteria.
+
+---
+
+## Quick recommendations (optional next steps) 💡
+- For issues I flagged **Neither** but that are small/low-risk (e.g., `issue-001`, `issue-006`, `issue-012`), consider adding a short “PRs welcome — Good First Issue” note or a checklist to invite contributors; that will increase contribution flow.  
+- For items marked **Help Wanted**, add a brief “what a PR should include” checklist and any required test steps to reduce friction for contributors.  
+- If you'd like, I can draft suggested issue body updates or create label changes to apply these recommendations.
+
+Would you like me to prepare PR-ready label descriptions and small issue edits to make the repo more contributor-friendly?
