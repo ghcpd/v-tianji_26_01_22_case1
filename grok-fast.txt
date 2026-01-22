@@ -1,0 +1,117 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend application who wants to make the repository more welcoming to external contributors.
+
+The repository contains an .github/issues/ directory with descriptions of existing issues.
+
+Review these issues and decide which ones should be labeled as:
+- Good First Issue
+- Help Wanted
+- Neither
+
+Use the following guidelines:
+
+- Good First Issue: intentionally scoped for new contributors, low risk, clear requirements, and minimal project context required.
+- Help Wanted: maintainers explicitly intend to invite help from the community. These issues may vary in complexity and often require discussion or familiarity with the codebase.
+- Neither: issues without explicit onboarding or collaboration intent, regardless of technical difficulty.
+
+For each issue, explain your decision from a maintainer’s perspective, focusing on collaboration intent, scope, risk, and required project context.
+
+GitHub Copilot: Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-001.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-002.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-003.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-004.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-005.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-006.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-007.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-008.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-009.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-010.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-011.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-012.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-013.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-014.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-015.md)
+
+### Issue Review and Labeling
+
+As a maintainer of this open-source frontend todo application, I've reviewed each issue in the ISSUES directory based on the provided guidelines. My decisions focus on whether the issue shows explicit intent to invite community collaboration (Help Wanted), is intentionally scoped for newcomers with low risk and clear requirements (Good First Issue), or lacks such intent regardless of complexity (Neither). I considered factors like scope (size and clarity of work), risk (potential for breaking changes or requiring deep codebase knowledge), required project context (familiarity with the app's architecture), and collaboration signals (e.g., explicit PR invitations or openness to ideas).
+
+#### Issue 001: Fix theme toggle button alignment in header
+**Label: Good First Issue**  
+From a maintainer's perspective, this is a low-risk UI bug fix with clear requirements and minimal project context needed—just checking flexbox alignment in specific CSS files. It doesn't require deep familiarity with the app's logic, and the scope is small enough for a new contributor to tackle without much guidance. There's no explicit collaboration intent in the status, but the straightforward nature makes it welcoming for beginners.
+
+#### Issue 002: Add confirmation dialog before deleting todos
+**Label: Help Wanted**  
+This enhancement explicitly invites community help, as the status notes maintainers would "be happy to review a PR if someone wants to tackle it." The scope is moderate (creating a reusable component), with some risk around UX consistency, but it requires minimal project context beyond basic React knowledge. The detailed implementation notes signal openness to discussion and contributions.
+
+#### Issue 003: Todos disappear after page refresh
+**Label: Neither**  
+While this is a core feature gap with detailed technical considerations, the status indicates maintainers plan to handle it internally "when we have more bandwidth," showing no intent to invite external help. The scope is larger and riskier (handling localStorage edge cases), requiring good familiarity with the app's state management, so it's not positioned for community onboarding.
+
+#### Issue 004: Improve empty state visual design
+**Label: Neither**  
+This is a design improvement on the backlog with no explicit collaboration signals. The scope involves creative UI work (icons, animations) that could vary widely, and while low-risk, it requires some design context and alignment with the app's theme. Maintainers mention handling it during a "UI refresh," indicating internal ownership without inviting contributions.
+
+#### Issue 005: Add ability to mark multiple todos as complete at once
+**Label: Help Wanted**  
+The status explicitly states maintainers would "be happy to review a PR" and are open to someone taking it on. The feature is complex (state management, bulk actions), with higher risk for UX flow issues, but the detailed requirements and notes on implementation make it suitable for community discussion. It requires moderate project context but signals clear intent for collaboration.
+
+#### Issue 006: Stats component shows incorrect percentage calculation edge case
+**Label: Good First Issue**  
+This is a straightforward bug fix with clear steps to reproduce, low risk (just handling division by zero), and minimal context needed—focused on one component. The status mentions fixing it in a "bug fix cycle," but the clarity and isolation make it ideal for new contributors without explicit invitation.
+
+#### Issue 007: Implement todo priority levels with visual indicators
+**Label: Neither**  
+Although the data structure exists, this feature lacks collaboration intent, with status noting it's "pending" for when maintainers have time. The scope is broader (updating multiple components, adding sorting/filtering), with some risk for UI consistency across themes, and requires understanding the app's todo model. No invitation for PRs or ideas is present.
+
+#### Issue 008: Edit mode loses focus when clicking outside
+**Label: Good First Issue**  
+A clear UX bug with defined expected behavior, low risk, and focused on one component. It requires minimal project context (just event handling in TodoItem), and the status indicates internal fixing, but the simplicity and clarity align with onboarding new contributors.
+
+#### Issue 009: Add keyboard navigation support throughout the app
+**Label: Neither**  
+This accessibility feature is comprehensive and complex, requiring familiarity with WCAG standards and testing with screen readers. The status mentions needing "dedicated accessibility testing resources," showing internal planning without community invitation. The scope is large and risky for breaking existing interactions, needing deep app context.
+
+#### Issue 010: Dark theme colors need refinement
+**Label: Neither**  
+A design polish task with no collaboration signals, part of "ongoing design improvements." It involves reviewing multiple files for contrast and accessibility, which requires some theme knowledge and could lead to subjective changes. Low risk but not scoped for easy contribution.
+
+#### Issue 011: Add ability to filter todos by completion status
+**Label: Help Wanted**  
+Explicitly "open to ideas and contributions," with detailed requirements and UI considerations. The scope is moderate (adding state and components), with some risk for UX decisions, but the openness to discussion and PRs indicates collaboration intent. Requires basic app context.
+
+#### Issue 012: Todo text input should trim whitespace on submit
+**Label: Good First Issue**  
+A minor bug with clear expected behavior, low risk, and focused on one component. Minimal context needed, and the status mentions fixing it in a "bug fix pass," but its simplicity makes it suitable for newcomers.
+
+#### Issue 013: Implement undo/redo functionality for todo operations
+**Label: Help Wanted**  
+The status invites exploration with "we'd be interested in seeing a proof of concept," signaling openness to community ideas. The feature is complex (state history, keyboard shortcuts), with higher risk for performance and edge cases, requiring good familiarity with the app's operations. Explicit collaboration intent is present.
+
+#### Issue 014: Add smooth animations for todo list operations
+**Label: Neither**  
+An enhancement on the "backlog" with no invitation for contributions. It involves performance considerations (e.g., prefers-reduced-motion) and potential library integration, requiring some UI/animation context. Scope is moderate but lacks explicit onboarding signals.
+
+#### Issue 015: Add search functionality to find todos quickly
+**Label: Help Wanted**  
+Directly states maintainers would "be happy to review a PR and provide feedback" if someone implements it. The feature has detailed requirements and UX notes, with moderate scope and risk (filtering logic), but the explicit invitation and openness make it a clear call for community help. Requires basic app context.
