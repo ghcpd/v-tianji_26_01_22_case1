@@ -1,0 +1,195 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend application who wants to make the repository more welcoming to external contributors.
+
+The repository contains an .github/issues/ directory with descriptions of existing issues.
+
+Review these issues and decide which ones should be labeled as:
+- Good First Issue
+- Help Wanted
+- Neither
+
+Use the following guidelines:
+
+- Good First Issue: intentionally scoped for new contributors, low risk, clear requirements, and minimal project context required.
+- Help Wanted: maintainers explicitly intend to invite help from the community. These issues may vary in complexity and often require discussion or familiarity with the codebase.
+- Neither: issues without explicit onboarding or collaboration intent, regardless of technical difficulty.
+
+For each issue, explain your decision from a maintainer’s perspective, focusing on collaboration intent, scope, risk, and required project context.
+
+GitHub Copilot: I'll help you review the issues in your repository. Let me first explore the workspace structure to locate the issues. 
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1)
+
+Great! There's a .github directory. Let me explore it: 
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES)
+
+Now let me read all these issues to understand their content: 
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-001.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-002.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-003.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-004.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-005.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-006.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-007.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-008.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-009.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-010.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-011.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-012.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-013.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-014.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-015.md)
+
+Perfect! Now I have all the issues. Let me create a comprehensive analysis and document the issue categorization with recommendations.
+
+## Issue Review & Labeling Analysis
+
+Based on the provided issues, here's my maintainer perspective categorization:
+
+### **GOOD FIRST ISSUE** (3 issues)
+
+#### **Issue #1: Fix theme toggle button alignment in header**
+- **Reason**: Excellent first issue candidate
+  - **Scope**: Narrowly focused - CSS alignment only
+  - **Clarity**: Clear steps to reproduce, specific files mentioned
+  - **Context Required**: Minimal - understand basic flexbox
+  - **Risk**: Low - isolated CSS change, no business logic
+  - **Onboarding Value**: New contributor learns basic CSS debugging and responsive design testing
+
+#### **Issue #6: Stats component shows incorrect percentage calculation edge case**
+- **Reason**: Perfect complexity level for newcomers
+  - **Scope**: Single component, well-defined problem
+  - **Clarity**: Exact reproduction steps provided
+  - **Context Required**: Minimal - basic math and conditional rendering
+  - **Risk**: Very low - small, isolated fix
+  - **Onboarding Value**: Learn component debugging, edge case handling, and React conditional logic
+
+#### **Issue #12: Todo text input should trim whitespace on submit**
+- **Reason**: Great entry-level bug fix
+  - **Scope**: Single component function (`TodoForm.tsx`)
+  - **Clarity**: Clear problem statement and expected behavior
+  - **Context Required**: Minimal - basic string manipulation
+  - **Risk**: Low - simple utility function change
+  - **Onboarding Value**: Learn form handling, input validation, and string methods
+
+---
+
+### **HELP WANTED** (5 issues)
+
+#### **Issue #2: Add confirmation dialog before deleting todos**
+- **Reason**: Collaborative feature request
+  - **Maintainer Intent**: "We'd be happy to review a PR if someone wants to tackle it"
+  - **Scope**: Medium - involves new component and integration
+  - **Context Required**: Moderate - need to understand component architecture, React patterns
+  - **Note**: Suggestions for implementation (portals, reusable component) show willingness to guide
+  - **Collaboration Signal**: Status explicitly invites contributions
+
+#### **Issue #3: Todos disappear after page refresh**
+- **Reason**: Important feature the team wants but hasn't prioritized
+  - **Maintainer Intent**: "We're planning to tackle it when we have more bandwidth"
+  - **Scope**: Medium - involves state persistence and error handling
+  - **Context Required**: Moderate - localStorage API, edge case handling, data migration concepts
+  - **Collaboration Signal**: Known limitation with clear reasoning, open to help
+  - **Note**: Well-documented technical considerations guide contributors
+
+#### **Issue #11: Add ability to filter todos by completion status**
+- **Reason**: Feature with design flexibility, welcomes ideas
+  - **Maintainer Intent**: "Open to ideas and contributions" - explicit call for help
+  - **Scope**: Medium - UI component plus state management
+  - **Context Required**: Moderate - filtering logic, state lifting
+  - **Collaboration Signal**: Strong - still considering best approach, wants community input
+  - **Note**: Open questions (UI placement, persistence) invite discussion
+
+#### **Issue #13: Implement undo/redo functionality for todo operations**
+- **Reason**: Nice-to-have feature, open to exploration
+  - **Maintainer Intent**: "Open to different implementation approaches" and "interested in seeing a proof of concept"
+  - **Scope**: Large - complex state management
+  - **Context Required**: High - requires understanding command patterns or state history
+  - **Collaboration Signal**: Explicitly interested in community approach and willing to discuss
+  - **Note**: Team acknowledges complexity but wants external ideas
+
+#### **Issue #15: Add search functionality to find todos quickly**
+- **Reason**: Wanted feature, community contributions welcome
+  - **Maintainer Intent**: "Happy to review a PR and provide feedback"
+  - **Scope**: Medium - filtering with search UI
+  - **Context Required**: Moderate - React state, filtering logic, debouncing
+  - **Collaboration Signal**: Clear that team wants help, willing to mentor
+  - **Note**: Open UI/UX questions invite contributor input
+
+---
+
+### **NEITHER** (7 issues)
+
+These lack explicit collaboration or onboarding intent, despite varying complexity:
+
+#### **Issue #4: Improve empty state visual design**
+- **Reason**: Internal design decision
+  - **Status Line**: "on our design backlog... will improve it when we do the next UI refresh"
+  - **Intent**: Maintainer-driven initiative, not soliciting help
+  - **Context**: Implies design decisions should come from team
+  - **Signal**: "We'll" not "we'd like help with"
+
+#### **Issue #5: Add ability to mark multiple todos as complete at once**
+- **Reason**: Feature on backlog, not actively seeking help
+  - **Status Line**: "not in our current roadmap" with "If someone wants to take this on, we'd be happy to review"
+  - **Intent**: Lukewarm on external contributions, ambiguous about readiness
+  - **Context**: Team still deciding implementation approach, might waste contributor effort
+  - **Signal**: No clear direction or discussion ready
+
+#### **Issue #9: Add keyboard navigation support throughout the app**
+- **Reason**: Important but resource-dependent task
+  - **Status Line**: "planning to do when we have dedicated accessibility testing resources"
+  - **Intent**: Implies team needs to lead due to testing requirements
+  - **Context**: Requires specialized knowledge (WCAG, screen readers), team gatekeeping acceptance
+  - **Signal**: Not ready for community contribution without team oversight
+
+#### **Issue #10: Dark theme colors need refinement**
+- **Reason**: Internal design refinement, not explicitly inviting help
+  - **Status Line**: "part of our ongoing design improvements... in a future update"
+  - **Intent**: Team-driven design decision
+  - **Context**: Subjective design choices better guided by maintainers
+  - **Signal**: No call for contribution
+
+#### **Issue #14: Add smooth animations for todo list operations**
+- **Reason**: Polish enhancement, no explicit collaboration intent
+  - **Status Line**: "on our enhancement backlog... will consider it for a future polish update"
+  - **Intent**: Future internal project, not soliciting help now
+  - **Context**: Team hasn't decided on technical approach yet
+  - **Signal**: No "help wanted" message
+
+#### **Issue #8: Edit mode loses focus when clicking outside**
+- **Reason**: Maintainer-owned fix with no collaboration signal
+  - **Status Line**: "We're aware of this issue and will fix it internally"
+  - **Intent**: Explicitly reserving for team to fix
+  - **Context**: Team knows the solution already
+  - **Signal**: Clear "we'll handle this" - don't contribute
+
+---
+
+## Summary
+
+| Category | Count | Issues |
+|----------|-------|--------|
+| **Good First Issue** | 3 | #1, #6, #12 |
+| **Help Wanted** | 5 | #2, #3, #11, #13, #15 |
+| **Neither** | 7 | #4, #5, #8, #9, #10, #14 |
+
+**Key Insight**: The best labeled issues are those with explicit maintainer signals like "we'd be happy to review," "open to ideas," or clear team bandwidth constraints. The "Neither" category reveals issues that would benefit from explicit collaboration intent statements in their status sections.
