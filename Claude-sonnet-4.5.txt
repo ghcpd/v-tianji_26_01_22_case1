@@ -1,0 +1,128 @@
+User: Prompt
+You are a maintainer of an existing open-source frontend application who wants to make the repository more welcoming to external contributors.
+
+The repository contains an .github/issues/ directory with descriptions of existing issues.
+
+Review these issues and decide which ones should be labeled as:
+- Good First Issue
+- Help Wanted
+- Neither
+
+Use the following guidelines:
+
+- Good First Issue: intentionally scoped for new contributors, low risk, clear requirements, and minimal project context required.
+- Help Wanted: maintainers explicitly intend to invite help from the community. These issues may vary in complexity and often require discussion or familiarity with the codebase.
+- Neither: issues without explicit onboarding or collaboration intent, regardless of technical difficulty.
+
+For each issue, explain your decision from a maintainer’s perspective, focusing on collaboration intent, scope, risk, and required project context.
+
+GitHub Copilot: I'll help you review the issues in the repository and categorize them appropriately. Let me first check if the issues directory exists and examine its contents. 
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES)
+
+Great! I found 15 issues. Let me read all of them to review and categorize each one. 
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-001.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-002.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-003.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-004.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-005.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-006.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-007.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-008.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-009.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-010.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-011.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-012.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-013.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-014.md)
+
+Read [](file:///c%3A/Users/v-tianji/Desktop/ghcpd/v-tianji_26_01_22_case1/.github/ISSUES/issue-015.md)
+
+Perfect! I've reviewed all 15 issues. Let me now analyze each one and provide my categorization with explanations from a maintainer's perspective.
+
+## Issue Categorization Analysis
+
+Based on my review of all 15 issues, here's my categorization:
+
+### **Good First Issue** (4 issues)
+
+**[Issue #1 - Fix theme toggle button alignment in header](.github/ISSUES/issue-001.md)**
+- **Rationale**: Classic good first issue. Scoped to CSS alignment, low risk of breaking existing functionality, specific files identified, clear success criteria. New contributors can see immediate visual results. No complex state management or architectural knowledge required.
+
+**[Issue #4 - Improve empty state visual design](.github/ISSUES/issue-004.md)**
+- **Rationale**: Well-scoped UI improvement with clear scope (one component). Low risk, allows creativity within constraints. Requires only basic React and CSS knowledge. Good for contributors interested in visual design. Status indicates it's on the backlog, suggesting maintainers are open to contributions.
+
+**[Issue #12 - Todo text input should trim whitespace on submit](.github/ISSUES/issue-012.md)**
+- **Rationale**: Small, self-contained bug fix. Clear problem statement, specific file to modify, straightforward solution. Perfect for someone learning the codebase - touches a single component with obvious logic. Very low risk.
+
+**[Issue #14 - Add smooth animations for todo list operations](.github/ISSUES/issue-014.md)**
+- **Rationale**: Intentionally scoped enhancement with clear technical guidance. Contributors can start with simple CSS transitions. Status indicates it's on the backlog. Important accessibility note (prefers-reduced-motion) is called out. Allows incremental implementation.
+
+---
+
+### **Help Wanted** (7 issues)
+
+**[Issue #2 - Add confirmation dialog before deleting todos](.github/ISSUES/issue-002.md)**
+- **Rationale**: Status explicitly says "We'd be happy to review a PR if someone wants to tackle it." Clear invitation for community help. More complex than good first issue (requires creating reusable component, React portals, accessibility). Maintainers indicate it's not in immediate sprint but welcome external contribution.
+
+**[Issue #3 - Todos disappear after page refresh](.github/ISSUES/issue-003.md)**
+- **Rationale**: Important feature with significant complexity (edge cases, error handling, data migration). Status says "we'd like to address" but waiting for bandwidth. Clear signal maintainers want help. Requires understanding of browser APIs and error scenarios.
+
+**[Issue #5 - Add ability to mark multiple todos as complete at once](.github/ISSUES/issue-005.md)**
+- **Rationale**: Status explicitly states "We're focusing on core functionality first. If someone wants to take this on, we'd be happy to review a PR." Direct invitation for community contribution. Larger feature requiring careful UX consideration and multiple file changes.
+
+**[Issue #7 - Implement todo priority levels with visual indicators](.github/ISSUES/issue-007.md)**
+- **Rationale**: Infrastructure already exists (data model in place), UI implementation needed. Status says "would be a nice addition when we have time" - clear signal maintainers want help. Medium complexity, requires design decisions but with clear guidance.
+
+**[Issue #11 - Add ability to filter todos by completion status](.github/ISSUES/issue-011.md)**
+- **Rationale**: Status says "Open to ideas and contributions" - explicit collaboration invitation. Maintainers indicate they're "still considering the best UI/UX approach," showing openness to community input and discussion.
+
+**[Issue #13 - Implement undo/redo functionality](.github/ISSUES/issue-013.md)**
+- **Rationale**: Status says "we'd be interested in seeing a proof of concept" and "open to different implementation approaches." Clear invitation for collaborative exploration. Complex feature where maintainers want community input on architecture.
+
+**[Issue #15 - Add search functionality](.github/ISSUES/issue-015.md)**
+- **Rationale**: Status explicitly states "If someone wants to implement it, we'd be happy to review a PR and provide feedback." Direct invitation for contribution. Clear requirements but needs design decisions. On roadmap but not prioritized internally.
+
+---
+
+### **Neither** (4 issues)
+
+**[Issue #6 - Stats component shows incorrect percentage calculation edge case](.github/ISSUES/issue-006.md)**
+- **Rationale**: Status says "We'll fix this in the next bug fix cycle" - maintainers are handling internally. No invitation for external help. Small bug that maintainers likely want to address themselves as part of broader QA.
+
+**[Issue #8 - Edit mode loses focus when clicking outside](.github/ISSUES/issue-008.md)**
+- **Rationale**: Status clearly states "We're aware of this issue and will fix it internally." Explicit signal that maintainers don't want external help. Bug requires understanding of complex edit behavior and state management.
+
+**[Issue #9 - Add keyboard navigation support throughout the app](.github/ISSUES/issue-009.md)**
+- **Rationale**: Status says maintainers are "planning to do when we have dedicated accessibility testing resources." Important feature but requires specialized testing infrastructure and expertise. No invitation for community contribution - maintainers want to handle with proper testing resources.
+
+**[Issue #10 - Dark theme colors need refinement](.github/ISSUES/issue-010.md)**
+- **Rationale**: Status says "This is part of our ongoing design improvements. We'll refine the dark theme colors in a future update." Indicates maintainers handling as part of broader design work. No collaboration intent expressed. Requires design consistency across entire app.
+
+---
+
+## Summary
+
+- **Good First Issue (4)**: #1, #4, #12, #14
+- **Help Wanted (7)**: #2, #3, #5, #7, #11, #13, #15
+- **Neither (4)**: #6, #8, #9, #10
+
+The key differentiator is **explicit collaboration intent** in the status section. "Help Wanted" issues consistently include phrases like "we'd be happy to review a PR," "open to contributions," or "we'd be interested in seeing." Issues marked "Neither" explicitly state maintainers will handle internally or require specialized resources not suited for general community contribution.
